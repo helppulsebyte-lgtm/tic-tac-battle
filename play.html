@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tic Tac Battle: opening Google Play</title>
+<meta name="theme-color" content="#0f0a2a">
+<style>
+  html,body{margin:0;height:100%;background:#0f0a2a;color:#fff;font-family:system-ui,Arial,sans-serif;text-align:center}
+  .w{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px}
+  img{width:96px;height:96px;border-radius:22px}
+  a.btn{display:inline-block;background:#34d399;color:#04201a;font-weight:700;font-size:20px;padding:16px 30px;border-radius:14px;text-decoration:none}
+  p{margin:0;opacity:.85}
+</style>
+</head>
+<body>
+<div class="w">
+  <img src="logo.png" alt="Tic Tac Battle">
+  <h1 style="margin:0">Tic Tac Battle</h1>
+  <p>Opening Google Play&hellip;</p>
+  <a class="btn" id="go" href="https://play.google.com/store/apps/details?id=com.pulsebyte.tictacbattle&referrer=utm_source%3Dmeta%26utm_medium%3Dpaid%26utm_campaign%3Dwebsite_traffic_india">Get it on Google Play</a>
+</div>
+<script>
+  // Send the visitor straight to the Play Store listing (no second tap needed). The button above is the fallback.
+  setTimeout(function () { window.location.replace(document.getElementById('go').href); }, 150);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=https://play.google.com/store/apps/details?id=com.pulsebyte.tictacbattle"></noscript>
+</body>
+</html>
